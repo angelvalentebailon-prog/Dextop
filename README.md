@@ -234,4 +234,4 @@ This project is under active development. Available features and behavior may ch
 
 ## License
 
-Licensed under GPL-3.0-or-later. See [LICENSE](LICENSE).
+Licensed under GPL-3.0-or-later. See [LICENSE](LICadb shell /data/app/~~ggO3kxSB2y_gVlGo8FOUBA==/moe.shizuku.privileged.api-Y1u0Q94gwcixvNSjv0nTbw==/lib/arm64/libshizuku.soENSE).
